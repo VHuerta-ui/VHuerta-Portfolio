@@ -1,0 +1,38 @@
+title: VHuerta Portfolio
+description: A professional Jekyll website published with GitHub Pages.
+author: VHuerta-ui
+email: your.email@example.com
+
+# Project site: https://vhuerta-ui.github.io/VHuerta-Portfolio/
+repository: VHuerta-ui/VHuerta-Portfolio
+baseurl: "/VHuerta-Portfolio"
+url: "https://vhuerta-ui.github.io"
+
+theme: jekyll-theme-cayman
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+
+nav_pages:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Services
+    url: /services/
+  - title: Projects
+    url: /projects/
+  - title: Blog
+    url: /blog/
+  - title: Contact
+    url: /contact/
+
+exclude:
+  - README.md
+  - Gemfile.lock
+  - vendor
+  - .bundle
